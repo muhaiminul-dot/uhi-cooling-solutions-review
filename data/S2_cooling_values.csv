@@ -1,0 +1,182 @@
+id,cite,doi,sol,solution,metric,value,method,scale,note,koppen,region
+2,Peng et al. 2021,10.1016/j.rse.2020.112135,PRK,Parks & green space,LST,3.02,R,N,park mean vs surroundings Shenzhen,C,East Asia
+7,Broadbent et al. 2022,10.1016/j.scitotenv.2021.151326,CRW,Cool roofs & walls,Ta,0.66,S,U,uniform cool roofs Maricopa,B,North America
+8,Geng et al. 2022,10.1016/j.scitotenv.2022.153806,PRK,Parks & green space,LST,5.13,R,N,207 parks max,C,East Asia
+11,Speak et al. 2020,10.1016/j.landurbplan.2020.103748,TRE,Trees,Ts,19.0,F,C,tree shade surface max Bolzano,C,Europe
+12,Peng et al. 2020,10.1016/j.landurbplan.2020.103873,BLU,Blue spaces,LST,5.54,R,N,waterbody max PRD,C,East Asia
+13,Bartesaghi-Koc et al. 2020,10.1016/j.landurbplan.2020.103893,TRE,Trees,LST,8.0,R,N,dense canopy Sydney,C,Oceania
+13,Bartesaghi-Koc et al. 2020,10.1016/j.landurbplan.2020.103893,BLU,Blue spaces,LST,12.0,R,N,water bodies Sydney,C,Oceania
+13,Bartesaghi-Koc et al. 2020,10.1016/j.landurbplan.2020.103893,NBS,Integrated NBS,LST,8.0,R,N,irrigated vegetation Sydney,C,Oceania
+15,Ouyang et al. 2023,10.1016/j.landurbplan.2023.104808,TRE,Trees,Ta,1.1,S,C,30% trees,C,East Asia
+15,Ouyang et al. 2023,10.1016/j.landurbplan.2023.104808,TRE,Trees,MRT,16.49,S,C,30% trees,C,East Asia
+15,Ouyang et al. 2023,10.1016/j.landurbplan.2023.104808,TRE,Trees,PET,9.03,S,C,30% trees,C,East Asia
+16,Zhou et al. 2025,10.1016/j.landurbplan.2024.105242,PRK,Parks & green space,LST,3.98,R,N,pocket parks Shanghai,C,East Asia
+16,Zhou et al. 2025,10.1016/j.landurbplan.2024.105242,PRK,Parks & green space,Ta,1.18,F,N,pocket parks Shanghai,C,East Asia
+18,Zhang et al. 2026,10.1016/j.enconman.2026.121097,GRW,Green roofs & walls,Ta,0.36,S,N,VGS Ningbo,C,East Asia
+19,He et al. 2019,10.1016/j.landusepol.2019.05.003,NBS,Integrated NBS,LST,0.92,R,U,sponge city UHI,C,East Asia
+20,Marando et al. 2019,10.1016/j.ecolmodel.2018.11.011,NBS,Integrated NBS,LST,3.2,R,N,urban forest Rome,C,Europe
+20,Marando et al. 2019,10.1016/j.ecolmodel.2018.11.011,TRE,Trees,LST,1.3,R,C,street trees Rome,C,Europe
+23,Yang et al. 2017,10.1016/j.apenergy.2017.01.079,PRK,Parks & green space,Ta,2.42,S,N,park greening CFD,C,East Asia
+24,Xi et al. 2023,10.1016/j.apenergy.2023.121197,TRE,Trees,Ta,1.05,S,C,trees+shrubs streets,Multiple,Global / multi-region
+26,Yang et al. 2017,10.1016/j.buildenv.2017.06.015,CRW,Cool roofs & walls,Ts,6.8,F,M,PCM cool roof mock-up,D,East Asia
+28,Wang et al. 2018,10.1016/j.buildenv.2018.05.033,CPV,Cool pavements,Ts,10.0,F,M,permeable sprinkled,C,East Asia
+28,Wang et al. 2018,10.1016/j.buildenv.2018.05.033,CPV,Cool pavements,Comfort,2.0,F,M,WBGT permeable sprinkled,C,East Asia
+31,Aboelata & Sodoudi 2019,10.1016/j.buildenv.2019.106407,TRE,Trees,PET,4.0,S,N,50% trees Cairo,B,Middle East & N. Africa
+34,Wang et al. 2022,10.1016/j.buildenv.2022.109082,CRW,Cool roofs & walls,Ta,0.8,S,U,cool roofs Berlin,C,Europe
+34,Wang et al. 2022,10.1016/j.buildenv.2022.109082,GRW,Green roofs & walls,Ta,0.71,S,U,irrigated green roofs Berlin,C,Europe
+35,Zuo et al. 2022,10.1016/j.buildenv.2022.109367,GRW,Green roofs & walls,LST,0.94,R,N,green roofs LCZ1,C,East Asia
+37,Su et al. 2022,10.1016/j.buildenv.2022.109600,NBS,Integrated NBS,Ta,1.05,S,N,NBS Beijing hutong,D,East Asia
+37,Su et al. 2022,10.1016/j.buildenv.2022.109600,NBS,Integrated NBS,PET,1.66,S,N,NBS Beijing,D,East Asia
+39,Wang et al. 2023,10.1016/j.buildenv.2023.110880,CRW,Cool roofs & walls,Ta,1.5,S,U,white roofs PRD,C,East Asia
+39,Wang et al. 2023,10.1016/j.buildenv.2023.110880,CRW,Cool roofs & walls,Ts,4.8,S,U,white roofs ground surface,C,East Asia
+39,Wang et al. 2023,10.1016/j.buildenv.2023.110880,GRW,Green roofs & walls,Ta,0.7,S,U,green roofs PRD,C,East Asia
+39,Wang et al. 2023,10.1016/j.buildenv.2023.110880,GRW,Green roofs & walls,Ts,1.9,S,U,green roofs ground surface,C,East Asia
+39,Wang et al. 2023,10.1016/j.buildenv.2023.110880,CRW,Cool roofs & walls,Comfort,0.8,S,U,WBGT white roofs,C,East Asia
+41,Zuckerman et al. 2025,10.1016/j.buildenv.2024.112151,GRW,Green roofs & walls,Ta,2.04,F,C,VGS heat wave,C,Europe
+41,Zuckerman et al. 2025,10.1016/j.buildenv.2024.112151,GRW,Green roofs & walls,MRT,4.1,F,C,VGS,C,Europe
+41,Zuckerman et al. 2025,10.1016/j.buildenv.2024.112151,GRW,Green roofs & walls,PET,1.07,F,C,VGS,C,Europe
+41,Zuckerman et al. 2025,10.1016/j.buildenv.2024.112151,GRW,Green roofs & walls,UTCI,0.8,F,C,VGS,C,Europe
+42,Yang et al. 2025,10.1016/j.buildenv.2024.112513,BLU,Blue spaces,Ta,2.2,S,C,water body canyon,C,East Asia
+42,Yang et al. 2025,10.1016/j.buildenv.2024.112513,TRE,Trees,Ta,3.2,S,C,trees canyon,C,East Asia
+42,Yang et al. 2025,10.1016/j.buildenv.2024.112513,BLU,Blue spaces,PET,1.3,S,C,water body,C,East Asia
+42,Yang et al. 2025,10.1016/j.buildenv.2024.112513,NBS,Integrated NBS,Ta,4.0,S,C,trees+water under canopy,C,East Asia
+43,Shi et al. 2025,10.1016/j.buildenv.2025.113096,NBS,Integrated NBS,Ta,4.8,S,C,GBI 20 m canyon,C,East Asia
+44,Aboelata 2021,10.1016/j.energy.2020.119514,GRW,Green roofs & walls,Ta,1.7,S,N,extensive green roofs Cairo,B,Middle East & N. Africa
+44,Aboelata 2021,10.1016/j.energy.2020.119514,TRE,Trees,Ta,0.1,S,N,trees+grass dense Cairo,B,Middle East & N. Africa
+47,Tan et al. 2016,10.1016/j.enbuild.2015.06.031,TRE,Trees,Ta,1.5,S,C,trees high SVF HK,C,East Asia
+47,Tan et al. 2016,10.1016/j.enbuild.2015.06.031,TRE,Trees,Ts,18.7,S,C,road shaded HK,C,East Asia
+47,Tan et al. 2016,10.1016/j.enbuild.2015.06.031,TRE,Trees,MRT,26.0,S,C,trees high SVF,C,East Asia
+48,Wang et al. 2016,10.1016/j.enbuild.2015.06.046,CPV,Cool pavements,Ts,7.9,S,N,cool pavement Toronto,D,North America
+48,Wang et al. 2016,10.1016/j.enbuild.2015.06.046,CRW,Cool roofs & walls,Ts,11.3,S,N,cool roof Toronto,D,North America
+48,Wang et al. 2016,10.1016/j.enbuild.2015.06.046,NBS,Integrated NBS,Ta,0.8,S,N,10% vegetation Toronto,D,North America
+49,Chung & Park 2016,10.1016/j.enbuild.2015.12.056,CRW,Cool roofs & walls,Ts,20.0,F,M,PCM tiles,D,East Asia
+51,Afshari 2017,10.1016/j.enbuild.2017.01.008,GRW,Green roofs & walls,Ta,0.9,S,U,VGS all buildings,B,Middle East & N. Africa
+51,Afshari 2017,10.1016/j.enbuild.2017.01.008,GRW,Green roofs & walls,Ts,14.0,S,M,VGS wall surface,B,Middle East & N. Africa
+52,Morakinyo et al. 2017,10.1016/j.enbuild.2017.03.066,GRW,Green roofs & walls,Ta,0.6,S,C,green roof outdoor,Multiple,Global / multi-region
+52,Morakinyo et al. 2017,10.1016/j.enbuild.2017.03.066,GRW,Green roofs & walls,Ts,14.0,S,M,intensive green roof Cairo surface,Multiple,Global / multi-region
+53,Bevilacqua et al. 2017,10.1016/j.enbuild.2017.05.081,GRW,Green roofs & walls,Ts,34.1,F,M,green roof plots,C,Europe
+54,Santamouris et al. 2018,10.1016/j.enbuild.2018.02.007,CRW,Cool roofs & walls,Ta,3.0,S,U,city albedo 0.6 Sydney,C,Oceania
+54,Santamouris et al. 2018,10.1016/j.enbuild.2018.02.007,CPV,Cool pavements,Ta,0.5,S,U,cool pavements Sydney,C,Oceania
+55,Yang et al. 2019,10.1016/j.enbuild.2019.109537,CRW,Cool roofs & walls,Ts,4.9,F,M,PCM cool roof,D,East Asia
+57,Khorat et al. 2024,10.1016/j.enbuild.2023.113751,CRW,Cool roofs & walls,Ta,2.3,S,U,cool roofs Kolkata,A,South Asia
+57,Khorat et al. 2024,10.1016/j.enbuild.2023.113751,CRW,Cool roofs & walls,Ts,21.8,S,U,roof surface Kolkata,A,South Asia
+57,Khorat et al. 2024,10.1016/j.enbuild.2023.113751,CRW,Cool roofs & walls,UTCI,1.8,S,U,cool roofs Kolkata,A,South Asia
+58,Khabir et al. 2025,10.1016/j.enbuild.2025.116008,CRW,Cool roofs & walls,Ts,2.5,S,M,reflective facade materials,Multiple,Global / multi-region
+62,Razzaghmanesh et al. 2016,10.1016/j.ufug.2015.11.013,GRW,Green roofs & walls,Ts,5.0,F,M,green roof field,C,Oceania
+63,Park et al. 2017,10.1016/j.ufug.2016.12.005,PRK,Parks & green space,Ta,3.5,F,N,small green space Seoul,D,East Asia
+66,Richards et al. 2020,10.1016/j.ufug.2020.126651,TRE,Trees,Ta,1.7,F,N,secondary forest Singapore,A,Southeast Asia
+67,Sun et al. 2020,10.1016/j.ufug.2020.126838,BLU,Blue spaces,LST,2.23,R,N,water body,C,East Asia
+70,Wang & Akbari 2016,10.1016/j.scs.2016.04.013,TRE,Trees,Ta,1.3,S,C,street trees Montreal,D,North America
+71,Wang & Akbari 2016,10.1016/j.scs.2016.04.015,TRE,Trees,Ta,0.3,S,C,street trees Montreal,D,North America
+71,Wang & Akbari 2016,10.1016/j.scs.2016.04.015,TRE,Trees,MRT,3.0,S,C,street trees Montreal,D,North America
+71,Wang & Akbari 2016,10.1016/j.scs.2016.04.015,TRE,Trees,PET,2.1,S,C,street trees Montreal,D,North America
+71,Wang & Akbari 2016,10.1016/j.scs.2016.04.015,CPV,Cool pavements,MRT,3.3,S,C,paving stones vs asphalt,D,North America
+71,Wang & Akbari 2016,10.1016/j.scs.2016.04.015,CPV,Cool pavements,PET,4.0,S,C,paving stones vs asphalt,D,North America
+72,Salata et al. 2017,10.1016/j.scs.2017.01.006,NBS,Integrated NBS,Ta,1.49,S,N,vegetation configuration Rome,C,Europe
+73,Lu et al. 2017,10.1016/j.scs.2017.04.017,PRK,Parks & green space,Ta,2.0,S,N,park cool island,C,East Asia
+73,Lu et al. 2017,10.1016/j.scs.2017.04.017,PRK,Parks & green space,MRT,30.0,S,N,park shade,C,East Asia
+74,Kolokotsa et al. 2018,10.1016/j.scs.2017.11.035,CPV,Cool pavements,Ts,10.0,F,M,cool pavement Acharnes,C,Europe
+78,Qiu & Jia 2020,10.1016/j.scs.2019.101864,PRK,Parks & green space,LST,1.71,R,N,Beijing parks mean max,D,East Asia
+80,McConnell et al. 2022,10.1016/j.scs.2021.103376,GRW,Green roofs & walls,LST,2.55,R,N,Chicago green roof quasi-experimental,D,North America
+83,Shi et al. 2023,10.1016/j.scs.2023.104519,PRK,Parks & green space,LST,2.34,R,N,1337 parks mean,C,East Asia
+85,Lu et al. 2023,10.1016/j.scs.2023.104925,CRW,Cool roofs & walls,Ta,3.5,S,U,rooftop albedo Vancouver,D,North America
+86,Islam et al. 2024,10.1016/j.scs.2024.105666,NBS,Integrated NBS,LST,2.51,R,N,BGI Kolkata,A,South Asia
+88,Zhang et al. 2025,10.1016/j.scs.2024.106087,PRK,Parks & green space,LST,1.64,R,N,parks Austin,D,East Asia
+92,Deng et al. 2026,10.1016/j.scs.2026.107149,BLU,Blue spaces,LST,1.88,R,N,large water 0-50 m,C,East Asia
+93,Xu et al. 2026,10.1016/j.scs.2026.107305,NBS,Integrated NBS,Ts,2.75,S,N,pervious pavement+bioretention,C,East Asia
+93,Xu et al. 2026,10.1016/j.scs.2026.107305,NBS,Integrated NBS,PET,1.79,S,N,pervious pavement+bioretention,C,East Asia
+96,Elmagri et al. 2024,10.1016/j.buildenv.2024.112095,CPV,Cool pavements,Ts,13.0,F,M,cool pavement Egypt,B,North America
+96,Elmagri et al. 2024,10.1016/j.buildenv.2024.112095,CPV,Cool pavements,MRT,-7.0,F,C,cool pavement MRT increase,B,North America
+97,Younes et al. 2022,10.1016/j.scs.2022.103932,RAD,Radiative & advanced,Ta,0.8,S,N,RC roof panels Beirut,C,Middle East & N. Africa
+98,Jia & Wang 2021,10.1016/j.buildenv.2021.107988,CPV,Cool pavements,Ta,0.36,S,N,cool pavements HK,C,East Asia
+98,Jia & Wang 2021,10.1016/j.buildenv.2021.107988,TRE,Trees,MRT,4.23,S,N,street trees HK,C,East Asia
+98,Jia & Wang 2021,10.1016/j.buildenv.2021.107988,TRE,Trees,UTCI,0.88,S,N,street trees HK,C,East Asia
+99,Kachmar et al. 2025,10.1016/j.scs.2025.106838,MSP,"Mist, shade & PV",Ta,6.4,S,C,windcatcher+mist 12 nozzles,C,Middle East & N. Africa
+99,Kachmar et al. 2025,10.1016/j.scs.2025.106838,MSP,"Mist, shade & PV",PET,8.8,S,C,windcatcher+mist,C,Middle East & N. Africa
+101,Li et al. 2025,10.1016/j.apenergy.2025.126138,RAD,Radiative & advanced,Ts,35.0,S,U,RC coatings Hong Kong,C,East Asia
+102,Li et al. 2026,10.1016/j.enbuild.2025.116834,MSP,"Mist, shade & PV",Ta,3.1,F,C,mist bus stop,C,East Asia
+103,Wang et al. 2022,10.1016/j.buildenv.2022.109083,CPV,Cool pavements,Ts,13.0,F,M,water-retaining blocks,C,East Asia
+118,Haddad et al. 2024,10.1038/s44284-023-00005-5,RAD,Radiative & advanced,Ta,4.5,S,U,super-cool roofs+pavements Riyadh,Multiple,Global / multi-region
+125,Schneider et al. 2023,10.1038/s41467-023-36972-5,CPV,Cool pavements,Ta,0.19,F,N,reflective pavement Phoenix,B,North America
+125,Schneider et al. 2023,10.1038/s41467-023-36972-5,CPV,Cool pavements,Ts,6.8,F,N,reflective pavement Phoenix,B,North America
+125,Schneider et al. 2023,10.1038/s41467-023-36972-5,CPV,Cool pavements,MRT,-2.3,F,C,reflective pavement MRT increase,B,North America
+126,Middel et al. 2020,10.1088/1748-9326/ab87d4,CPV,Cool pavements,Ts,6.0,F,C,coated asphalt LA,C,North America
+126,Middel et al. 2020,10.1088/1748-9326/ab87d4,CPV,Cool pavements,Ta,0.5,F,C,coated asphalt LA,C,North America
+126,Middel et al. 2020,10.1088/1748-9326/ab87d4,CPV,Cool pavements,MRT,-4.0,F,C,coated asphalt MRT increase,C,North America
+127,Ko et al. 2022,10.1088/1748-9326/ac58a8,CPV,Cool pavements,Ts,5.0,F,N,cool pavement Pacoima,C,North America
+127,Ko et al. 2022,10.1088/1748-9326/ac58a8,CPV,Cool pavements,Ta,0.2,F,N,cool pavement Pacoima,C,North America
+128,Khan et al. 2023,10.1007/s43762-023-00101-1,CRW,Cool roofs & walls,Ta,3.6,S,U,cool roof 85% albedo Kolkata,A,South Asia
+128,Khan et al. 2023,10.1007/s43762-023-00101-1,GRW,Green roofs & walls,Ta,0.9,S,U,100% green roof Kolkata,A,South Asia
+130,PNNL team 2025,,CRW,Cool roofs & walls,UTCI,1.5,S,N,cool roofs Toronto,B,North America
+130,PNNL team 2025,,GRW,Green roofs & walls,UTCI,0.5,S,N,green roofs,B,North America
+130,PNNL team 2025,,TRE,Trees,UTCI,5.0,S,N,street trees,B,North America
+131,Yang et al. 2025,10.3390/land14020264,NBS,Integrated NBS,Ta,1.8,S,U,sponge city plan Chengdu,C,East Asia
+166,Sharma et al. 2016,10.1088/1748-9326/11/6/064004,GRW,Green roofs & walls,Ts,3.0,S,U,100% green roof Chicago,D,North America
+166,Sharma et al. 2016,10.1088/1748-9326/11/6/064004,GRW,Green roofs & walls,Ta,0.5,S,U,green roof Chicago,D,North America
+167,Imran et al. 2018,10.1016/j.jclepro.2018.06.179,GRW,Green roofs & walls,Ts,3.8,S,U,90% green roof,C,Oceania
+167,Imran et al. 2018,10.1016/j.jclepro.2018.06.179,CRW,Cool roofs & walls,Ts,5.2,S,U,cool roof albedo 0.85,C,Oceania
+167,Imran et al. 2018,10.1016/j.jclepro.2018.06.179,GRW,Green roofs & walls,UTCI,1.5,S,U,green roof pedestrian,C,Oceania
+167,Imran et al. 2018,10.1016/j.jclepro.2018.06.179,CRW,Cool roofs & walls,UTCI,2.4,S,U,cool roof pedestrian,C,Oceania
+171,Knaus & Haase 2020,10.1016/j.ufug.2020.126738,GRW,Green roofs & walls,PET,9.0,S,M,intensive green roof roof-level,C,Europe
+172,Sun et al. 2016,10.1002/2016jd024873,GRW,Green roofs & walls,Ta,2.5,S,U,green roofs Beijing,D,East Asia
+173,Sharma et al. 2018,10.1088/1748-9326/aad93c,GRW,Green roofs & walls,Ts,5.08,S,U,green roof 100% NYC,C,North America
+173,Sharma et al. 2018,10.1088/1748-9326/aad93c,GRW,Green roofs & walls,Ta,1.66,S,U,green roof 100%,C,North America
+174,Feng et al. 2022,10.3389/fenvs.2022.874614,GRW,Green roofs & walls,Ta,0.2,F,N,green roofs downwind,C,East Asia
+176,Joshi & Teller 2024,10.1016/j.scitotenv.2024.173728,GRW,Green roofs & walls,Ta,0.5,S,U,realistic green roofs Liege,Multiple,Global / multi-region
+176,Joshi & Teller 2024,10.1016/j.scitotenv.2024.173728,GRW,Green roofs & walls,Ts,1.5,S,U,realistic green roofs Liege,Multiple,Global / multi-region
+177,Dong et al. 2020,10.1016/j.jclepro.2020.120152,GRW,Green roofs & walls,LST,0.91,R,N,green roofs Xiamen,C,East Asia
+181,Li et al. 2019,10.3390/en12152912,GRW,Green roofs & walls,Ta,0.25,S,C,living wall outdoor,C,East Asia
+184,Wang et al. 2018,10.1029/2018ef000891,TRE,Trees,Ta,3.06,S,U,tree shading CONUS,C,North America
+187,Zhao et al. 2023,10.1111/gcb.16667,TRE,Trees,LST,1.5,R,U,global cities tree cover,C,East Asia
+189,Alonzo et al. 2021,10.1088/1748-9326/ac12f2,TRE,Trees,Ta,1.8,F,N,canopy 5-90% afternoon,C,North America
+191,Wujeska-Klause & Pfautsch 2020,10.3390/f11090945,TRE,Trees,Ta,0.8,F,C,dense canopy street,C,Oceania
+197,Gobatti et al. 2025,10.1038/s42949-025-00220-0,TRE,Trees,UTCI,8.0,S,N,irrigated trees Toulouse,C,Europe
+200,Park et al. 2023,10.1016/j.landurbplan.2023.104874,TRE,Trees,Ts,11.3,F,C,full-morning shade,B,North America
+205,Du et al. 2022,10.1016/j.jenvman.2022.115346,PRK,Parks & green space,LST,0.78,R,N,parks hot extremes accumulative,C,East Asia
+206,Chen et al. 2022,10.1016/j.jclepro.2021.130252,PRK,Parks & green space,LST,3.5,R,N,60 parks Wuhan,C,East Asia
+208,Chibuike et al. 2018,10.1016/j.rsase.2018.04.006,PRK,Parks & green space,LST,2.04,R,N,Abuja park,A,Sub-Saharan Africa
+209,Zhang et al. 2024,10.1038/s41598-024-67277-2,PRK,Parks & green space,LST,3.27,R,N,33 parks Addis Ababa,C,Sub-Saharan Africa
+210,Anjos & Lopes 2017,10.3390/su9081379,PRK,Parks & green space,Ta,2.0,F,N,park cool island Brazil,A,Latin America
+211,Jacobs et al. 2020,10.1016/j.uclim.2020.100607,BLU,Blue spaces,Ta,0.6,S,C,small water bodies NL,C,Europe
+211,Jacobs et al. 2020,10.1016/j.uclim.2020.100607,BLU,Blue spaces,PET,1.9,S,C,small water bodies NL,C,Europe
+212,Gupta et al. 2019,10.1016/j.ejrs.2018.03.007,BLU,Blue spaces,Ta,2.0,F,C,river measurements,A,South Asia
+213,Wu & Zhang 2019,10.3390/su11030787,BLU,Blue spaces,LST,3.02,R,N,water bodies max,C,East Asia
+214,Cai et al. 2022,10.1016/j.jenvman.2022.116263,BLU,Blue spaces,LST,7.83,R,N,34 megacities max,C,East Asia
+224,Sahani et al. 2023,10.1016/j.envint.2023.108187,NBS,Integrated NBS,Ta,6.0,F,N,NBS sites heatwave UK,C,Europe
+226,Anderson et al. 2022,10.3390/atmos13071027,GRW,Green roofs & walls,Ta,0.9,F,N,green roofs Toronto monthly,D,North America
+226,Anderson et al. 2022,10.3390/atmos13071027,TRE,Trees,Ta,0.6,F,N,urban forestry Toronto,D,North America
+226,Anderson et al. 2022,10.3390/atmos13071027,GRW,Green roofs & walls,Ta,0.6,F,N,green walls Toronto,D,North America
+227,Zhao et al. 2025,10.1146/annurev-environ-111523-102159,NBS,Integrated NBS,Ta,1.0,S,U,NBS dense cities 2035,Multiple,Global / multi-region
+230,Chung & Sung 2025,10.1016/j.geosus.2025.100362,GRW,Green roofs & walls,Ta,0.17,S,U,100% green roofs Busan,C,East Asia
+230,Chung & Sung 2025,10.1016/j.geosus.2025.100362,CRW,Cool roofs & walls,Ta,0.26,S,U,100% cool roofs Busan,C,East Asia
+231,Eingrüber et al. 2026,10.1016/j.crm.2026.100894,NBS,Integrated NBS,Ta,6.3,S,N,high greenery scenarios Germany,C,Europe
+231,Eingrüber et al. 2026,10.1016/j.crm.2026.100894,NBS,Integrated NBS,PET,11.1,S,N,high greenery scenarios,C,Europe
+234,Elnabawi et al. 2023,10.1016/j.rineng.2023.101269,CRW,Cool roofs & walls,PET,0.84,S,N,cool roof Cairo,C,Europe
+234,Elnabawi et al. 2023,10.1016/j.rineng.2023.101269,GRW,Green roofs & walls,PET,0.67,S,N,green roof Cairo,C,Europe
+234,Elnabawi et al. 2023,10.1016/j.rineng.2023.101269,RAD,Radiative & advanced,PET,1.0,S,N,super cool roof Cairo,C,Europe
+238,Zhang et al. 2018,10.1021/acs.est.8b00732,CRW,Cool roofs & walls,Ta,0.64,S,C,cool walls LA peak,C,North America
+239,Brousse et al. 2024,10.1029/2024gl109634,CRW,Cool roofs & walls,Ta,2.0,S,U,cool roofs London max,C,Europe
+239,Brousse et al. 2024,10.1029/2024gl109634,GRW,Green roofs & walls,Ta,0.0,S,U,green roofs London,C,Europe
+239,Brousse et al. 2024,10.1029/2024gl109634,TRE,Trees,Ta,0.3,S,U,street vegetation London,C,Europe
+239,Brousse et al. 2024,10.1029/2024gl109634,MSP,"Mist, shade & PV",Ta,0.5,S,U,rooftop solar panels London,C,Europe
+240,Zhang et al. 2019,10.1021/acs.est.9b00626,CRW,Cool roofs & walls,Ta,0.43,S,U,cool roofs LA,C,North America
+244,Qin et al. 2018,10.1016/j.jclepro.2018.07.250,CPV,Cool pavements,Ts,10.0,F,M,water-retaining paver,C,East Asia
+247,Sen et al. 2019,10.3390/su11164452,CPV,Cool pavements,Ta,0.4,S,N,reflective concrete pavements,B,North America
+247,Sen et al. 2019,10.3390/su11164452,CRW,Cool roofs & walls,Ta,0.7,S,N,reflective roofs+walls,B,North America
+254,Wu et al. 2024,10.1126/science.adl0653,RAD,Radiative & advanced,Ts,6.2,F,M,radiative textile sub-ambient,D,North America
+258,Khatun et al. 2024,10.1007/s12273-024-1150-5,RAD,Radiative & advanced,Ta,2.3,S,U,RC materials tropical city,A,South Asia
+258,Khatun et al. 2024,10.1007/s12273-024-1150-5,RAD,Radiative & advanced,Ts,5.4,S,U,RC materials skin temperature,A,South Asia
+259,Adams et al. 2025,10.1016/j.uclim.2025.102364,RAD,Radiative & advanced,Ts,9.6,S,U,photonic meta-concrete Brussels,C,Europe
+259,Adams et al. 2025,10.1016/j.uclim.2025.102364,RAD,Radiative & advanced,Ta,2.7,S,U,photonic meta-concrete Brussels,C,Europe
+260,Dong et al. 2026,10.1038/s41377-026-02391-6,RAD,Radiative & advanced,Ts,3.1,F,M,haze-optimised emitter sub-ambient,C,East Asia
+268,Wang et al. 2024,10.3390/buildings14020336,MSP,"Mist, shade & PV",Ta,5.68,F,C,mist spraying hot-humid,C,East Asia
+269,Guoqing et al. 2021,10.1016/j.rset.2021.100008,MSP,"Mist, shade & PV",LST,2.3,R,N,solar park cool island,B,Global / multi-region
+274,Taleghani et al. 2016,10.1088/1748-9326/11/2/024003,CPV,Cool pavements,PET,-2.2,S,C,cool pavements PET increase LA,C,North America
+279,Terui & Narumi 2026,10.3390/su18104722,CRW,Cool roofs & walls,Ta,1.5,S,U,highly reflective roofs Osaka,C,East Asia
+279,Terui & Narumi 2026,10.3390/su18104722,GRW,Green roofs & walls,Ta,1.1,S,U,green roofs Osaka,C,East Asia
+281,Yao et al. 2022,10.1016/j.jclepro.2021.129852,PRK,Parks & green space,LST,8.0,R,N,parks furnace cities,C,East Asia
+282,Ballinas & Barradas 2016,10.2134/jeq2015.01.0056,TRE,Trees,Ta,2.0,S,N,24 Liquidambar per ha,C,Latin America
+285,Pramanik & Punia 2019,10.1007/s40808-019-00573-3,PRK,Parks & green space,LST,3.63,R,N,green space PCI,B,South Asia
+286,Xu et al. 2024,10.1021/acs.est.3c11048,PRK,Parks & green space,LST,4.73,R,U,green space coverage scenario,C,East Asia
+287,Khan et al. 2026,10.1016/j.uclim.2025.102761,RAD,Radiative & advanced,Ta,3.2,S,U,super cool materials Delhi,B,South Asia
+287,Khan et al. 2026,10.1016/j.uclim.2025.102761,RAD,Radiative & advanced,Ts,6.3,S,U,super cool materials Delhi,B,South Asia

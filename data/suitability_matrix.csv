@@ -1,0 +1,10 @@
+solution,city_scale_air_cooling,daytime_pedestrian_comfort,night_time_cooling,building_energy_saving,low_water_need,low_space_need,co_benefits,field_evidence,durability
+Trees,2,3,1,2,1,1,3,3,3
+Parks,2,3,2,1,1,1,3,3,3
+Green roofs/walls,1,1,1,2,1,3,3,2,2
+Blue spaces,2,2,1,1,1,1,3,2,3
+Integrated NBS,2,2,2,1,2,1,3,2,3
+Cool roofs/walls,3,2,2,3,3,3,1,2,2
+Cool pavements,1,1,2,1,3,3,2,2,1
+Radiative/advanced,3,2,2,3,3,3,1,1,1
+Mist/shade/PV,1,3,1,2,2,2,2,1,2
